@@ -17,9 +17,9 @@ This repository contains the teaching materials I helped developing and used whi
 
 | Module | Topic | Notebooks | Description |
 |--------|-------|-----------|-------------|
-| 0 | [Basics](./0%20Basics/) | 12 | Python fundamentals: variables, data structures, control flow |
-| 1 | [SQL](./1%20SQL/) | 11 | Database queries and data exploration with MySQL |
-| 2 | [Pandas](./2%20Pandas/) | 36 | Data manipulation, cleaning, and analysis |
+| 0 | [Basics](./0.%20Basics/) | 12 | Python fundamentals: variables, data structures, control flow |
+| 1 | [SQL](./1.%20SQL/) | 11 | Database queries and data exploration with MySQL |
+| 2 | [Pandas](./2.%20Pandas/) | 36 | Data manipulation, cleaning, and analysis |
 | 3 | [Data Storytelling](./3%20Data%20Storytelling/) | 16 | Visualization with Seaborn and narrative analysis |
 | 4 | [A/B Testing](./4.%20A_B%20Testing/) | 10 | Statistical testing and hypothesis validation |
 | 5 | [Data Engineering](./5.%20Data%20Engineering/) | 5 | APIs and database integration |
@@ -79,7 +79,7 @@ flowchart TB
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/yourusername/data-science-notebooks.git
+   git clone https://github.com/lisardo-iniesta/data-science-notebooks.git
    cd data-science-notebooks
    ```
 
