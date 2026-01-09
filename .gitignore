@@ -1,0 +1,40 @@
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.env
+*.egg-info/
+dist/
+build/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Project specific
+.claude/
+CLAUDE.md
+.compound-config.json
+plans/
+docs/
+todos/
+
+# Large model files and HuggingFace cache
+*.bin
+*.safetensors
+**/content/models--*
+**/models--*
