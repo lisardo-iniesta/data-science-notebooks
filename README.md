@@ -11,7 +11,7 @@
 
 ## About This Repository
 
-This repository contains the teaching materials I helped developing and used while teaching data science at a coding bootcamp. It provides a complete learning path from Python basics to cutting-edge Generative AI applications, organized into 10 progressive modules with hands-on exercises and solutions.
+This repository contains the teaching materials I helped developing and used while teaching data science at a coding bootcamp. It provides a complete learning path from Python basics to Generative AI applications, organized into 10 progressive modules with hands-on exercises and solutions.
 
 ## Curriculum Overview
 
